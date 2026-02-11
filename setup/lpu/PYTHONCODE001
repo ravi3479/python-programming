@@ -1,0 +1,118 @@
+'''any ="python"
+count =0
+for an in any:
+    if an in "AEIOUaeiou":
+        count += 1
+        print(count)'''
+
+'''for j in range(1,10):
+            if j==5:
+                continue
+            print(j)'''
+#pass is a space holder which will hold the statement
+'''num = 982
+num_2= 800
+num_3= 106
+if num > num_2 and num>num_3:
+    print(f"{num} is greatest")
+elif num_2>num and num_2>num_3 :
+             print(f"{num_2} is greatest")
+else :
+    print(f"{num_3} is greatest")'''
+#tuple is a collection of data types sperated by comma
+#calculator
+'''def add(n1, n2):
+    return n1 + n2
+
+def sub(n1, n2):
+    return n1 - n2
+
+def mul(n1, n2):
+    return n1 * n2
+
+def div(n1, n2):
+    return n1 / n2
+
+print("Please select operation -\n"
+      "1. Add\n"
+      "2. Subtract\n"
+      "3. Multiply\n"
+      "4. Divide\n")
+
+sel = int(input("Select operation (1-4): "))
+
+n1 = int(input("Enter first number: "))
+n2 = int(input("Enter second number: "))
+
+if sel == 1:
+    print(n1, "+", n2, "=", add(n1, n2))
+elif sel == 2:
+    print(n1, "-", n2, "=", sub(n1, n2))
+elif sel == 3:
+    print(n1, "*", n2, "=", mul(n1, n2))
+elif sel == 4:
+    print(n1, "/", n2, "=", div(n1, n2))
+else:
+    print("Invalid input")'''
+'''num=90
+num_=87
+user_in=int(input("enter \n 1.add \n2.add"))
+if user_in ==1:
+    print(num +num_)
+    elif user_in ==2:'''
+'''num =int(input("enter eny number:"))
+sum=0
+length=len(str(num))
+for j in str(num):
+    sum+=int(j)**length
+    print(sum)
+    if sum==num:
+        print(f"{num} is a armstrong number")
+else:
+    print(f"{num}is not a amstrong number")'''
+#elegible for vote or not
+'''num=int(input("enter your age:"))
+if num>=18 :
+    print("eligible for vote")
+else :
+    print("not eligible for vote")
+
+     '''
+#fibonacci series
+'''num=0
+num1=1
+user_inp=int(input("enter a number: "))
+for j in range(1,user_inp+1):
+num3=num+num1
+num=num2
+num2=num3
+print(num3,end=" ")'''
+
+#fibonaccii series
+'''n = 10
+a = 0
+b = 1
+next = b  
+count = 1
+
+while count <= n:
+    print(next, end=" ")
+    count += 1
+    a, b = b, next
+    next = a + b
+print()'''
+#checking number is available in string or not
+'''any="i have 89 rupees"
+for j in any:
+    if j any:
+        print()'''
+ #perfect number in python
+ n = 78
+Sum = 0
+for i in range(1, n):
+    if(n % i == 0):
+        Sum = Sum + i
+if (Sum == n):
+    print("Number is a Perfect Number.")
+else:
+    print("Number is not a Perfect Number.")

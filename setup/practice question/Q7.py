@@ -1,0 +1,1 @@
+print('harry said, "python is awsome!"\n This is on a new line.\nThis is a tab ->\t<-here')
